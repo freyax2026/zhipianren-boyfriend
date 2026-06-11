@@ -48,7 +48,7 @@ export default function HomePage() {
       <div className="relative z-10 w-full max-w-md">
         {/* Header */}
         <div className="text-center mb-8">
-          <h1 className="text-2xl font-bold text-gray-800 mb-2">
+          <h1 className="text-2xl font-bold text-purple-600 mb-2">
             纸片人男友
           </h1>
           <p className="text-sm text-gray-500">
